@@ -1,0 +1,1 @@
+declare module '@turbo360/turbo-sdk';
