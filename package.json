@@ -6,7 +6,7 @@
   "scripts": {
     "build": "tsc && chmod 755 build/server.js",
     "start": "node app.js",
-    "dev": "nodemon",
+    "dev": "npm run build && nodemon",
     "mcp:dev": "tsx src/index.ts",
     "mcp:inspect": "set DANGEROUSLY_OMIT_AUTH=true && npx @modelcontextprotocol/inspector npm run mcp:dev"
   },
